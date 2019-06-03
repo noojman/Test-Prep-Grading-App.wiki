@@ -57,4 +57,4 @@ Now, don't forget the Firebase import at the top of the file and you should be g
      import com.google.firebase.auth.FirebaseAuth;
      import com.google.firebase.auth.FirebaseUser;
 
-These imports will vary depending on your use cases.
+These imports will vary depending on your use cases. Now you are ready to begin using Firebase Authentication (and other Firebase features) in your Android application!
