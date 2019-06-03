@@ -52,6 +52,7 @@ Finally, in the same build.gradle file (app-level), add the dependency for the c
      }
 
 Now, don't forget the Firebase import at the top of the file and you should be good to go. For example, my Login screen uses these three imports:
+
      import com.google.firebase.auth.AuthResult;
      import com.google.firebase.auth.FirebaseAuth;
      import com.google.firebase.auth.FirebaseUser;
