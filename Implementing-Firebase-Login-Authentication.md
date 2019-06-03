@@ -33,7 +33,7 @@ Now, the root-level (project-level) build.gradle file needs some additional rule
 
 The module (app-level) build.gradle file also needs some changes as well, as follows:
 
-apply plugin: 'com.android.application'
+     apply plugin: 'com.android.application'
 
      android {
           // ...
