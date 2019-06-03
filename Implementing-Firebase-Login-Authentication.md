@@ -9,26 +9,26 @@ Now, the root-level (project-level) build.gradle file needs some additional rule
 `buildscript {`
 
      repositories {
-          // Check that you have the following line (if not, add it):
-          google()  // Google's Maven repository
+          // Check that you have the following line (if not, add it):`
+          google()  // Google's Maven repository`
      }
 
-     `dependencies {`
-          `// ...`
+     dependencies {
+          // ...
 
-          `// Add the following line:``
-          `classpath 'com.google.gms:google-services:4.0.1'`
-     `}`
-`}`
+          // Add the following line:`
+          classpath 'com.google.gms:google-services:4.0.1'
+     }
+}
 
-`allprojects {`
-     `// ...`
+allprojects {
+     // ...
 
-     `repositories {`
-          `// Check that you have the following line (if not, add it):`
-          `google()  // Google's Maven repository`
-          `// ...`
-     `}`
+     repositories {
+          // Check that you have the following line (if not, add it):
+          google()  // Google's Maven repository
+          // ...
+     }
 `}`
 
 The module (app-level) build.gradle file also needs some changes as well, as follows:
