@@ -8,10 +8,10 @@ Now, the root-level (project-level) build.gradle file needs some additional rule
 
 `buildscript {`
 
-     `repositories {`
-          `// Check that you have the following line (if not, add it):``
-          `google()  // Google's Maven repository``
-     `}`
+     repositories {
+          // Check that you have the following line (if not, add it):
+          google()  // Google's Maven repository
+     }
 
      `dependencies {`
           `// ...`
