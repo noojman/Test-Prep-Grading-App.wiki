@@ -35,12 +35,12 @@ The module (app-level) build.gradle file also needs some changes as well, as fol
 
 apply plugin: 'com.android.application'
 
-> android {
->   // ...
-> }
+     android {
+          // ...
+     }
 
-> // Add the following line to the bottom of the file:
-> apply plugin: 'com.google.gms.google-services'
+     // Add the following line to the bottom of the file:
+     apply plugin: 'com.google.gms.google-services'
 
 Finally, in the same build.gradle file (app-level), add the dependency for the core Firebase SDK.
 
