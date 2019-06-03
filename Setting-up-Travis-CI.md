@@ -54,3 +54,5 @@ Finally, we determine our script for compiling and running our tests.
 > script:
 >   - android list target
 >   - ./gradlew connectedAndroidTest
+
+Now, Travis CI should be able to compile and run tests automatically on each push to master on GitHub.
