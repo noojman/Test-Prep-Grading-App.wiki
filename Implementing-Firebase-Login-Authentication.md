@@ -6,7 +6,6 @@ Then, download the google-services.json configuration file and move it into the 
 
 Now, the root-level (project-level) build.gradle file needs some additional rules to include the Google Services plugin.
 
-``
 buildscript {
 
      repositories {
@@ -31,7 +30,6 @@ allprojects {
           // ...
      }
 }
-``
 
 The module (app-level) build.gradle file also needs some changes as well, as follows:
 
