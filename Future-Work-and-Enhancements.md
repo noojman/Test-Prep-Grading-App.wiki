@@ -12,3 +12,6 @@ The current User Report only displays user percentile, progress over time, and n
 
 ### Better Search Functionality
 As the volume of tests available in the database grows, proper search functionality will be required. There will need to be filtering for publishers, test subjects, and other factors.
+
+### More Test Templates
+Different tests may require differing numbers of multiple choice options, free response, fill in the blanks, and more. Each test will require a different layout which can be dynamically swapped out in the current design.
