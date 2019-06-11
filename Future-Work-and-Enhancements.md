@@ -9,3 +9,6 @@ This website will also include the above Verified Publisher Submission Page. Thi
 
 ### More Details and Navigation in User Report
 The current User Report only displays user percentile, progress over time, and next score prediction. Additional features could be added such as test-specific section details, strong and weak spots for different topics, and further personalized details catering to user requests.
+
+### Better Search Functionality
+As the volume of tests available in the database grows, proper search functionality will be required. There will need to be filtering for publishers, test subjects, and other factors.
