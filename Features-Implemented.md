@@ -1,1 +1,1 @@
-![Signing In](images/screenshots/sign_in_jpg)
+![Signing In](images/screenshots/sign_in.jpg)
