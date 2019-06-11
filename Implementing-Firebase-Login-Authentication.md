@@ -49,7 +49,9 @@ Finally, in the same build.gradle file (app-level), add the dependency for the c
           // add these two implementation dependencies - firebase-auth for authentication:
           implementation 'com.google.firebase:firebase-core:16.0.9'
           implementation 'com.google.firebase:firebase-auth:17.0.0'
-          implementation 'com.google.firebase:firebase-database:16.0.6' // add this line to use Firebase database
+
+          // add this line to use Firebase database
+          implementation 'com.google.firebase:firebase-database:16.0.6'
      }
 
 Now, don't forget the Firebase import at the top of the file and you should be good to go. For example, my Login screen uses these three imports:
