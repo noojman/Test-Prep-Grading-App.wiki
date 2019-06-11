@@ -1,1 +1,1 @@
-[[/images/screenshots/sign_in.jpg|Signing In]]
+![Signing In](images/screenshots/sign_in_jpg)
