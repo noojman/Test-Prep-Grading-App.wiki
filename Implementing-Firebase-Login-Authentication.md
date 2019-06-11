@@ -50,7 +50,7 @@ Finally, in the same build.gradle file (app-level), add the dependency for the c
           implementation 'com.google.firebase:firebase-core:16.0.9'
           implementation 'com.google.firebase:firebase-auth:17.0.0'
 
-          // add this line to use Firebase Cloud Forestore database
+          // add this line to use Firebase Cloud Firestore database
           implementation 'com.google.firebase:firebase-firestore:19.0.2'
      }
 
