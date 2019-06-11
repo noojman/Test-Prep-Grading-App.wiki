@@ -1,3 +1,3 @@
-![](https://imgur.com/gl8BXLt)
-![](https://imgur.com/UEMR1I3)
-![](https://imgur.com/X7NRlO7)
+![Sign In](https://imgur.com/gl8BXLt)
+![Create an Account](https://imgur.com/UEMR1I3)
+![Settings and Sign Out](https://imgur.com/X7NRlO7)
