@@ -1,4 +1,4 @@
-![Signing In](/images/screenshots/sign_in.jpg)
+[[images/screenshots/sign_in.jpg]]
 
 ![Creating an Account](/images/screenshots/create_account.jpg)
 
