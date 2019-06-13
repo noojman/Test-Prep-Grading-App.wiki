@@ -45,7 +45,7 @@ The user can press and select the test he or she just created. They will be brou
 
 Once the test begins, the timer also starts counting down (each test has its own pre-set timer value). The user will reference the book they obtained elsewhere, likely from the publisher, for the questions themselves. This app serves as an answer sheet and an auto-grader at the end.
 
-![Taking a Test with a Timer](images/take_test.jpg)
+![Taking a Test with a Timer](images/taking_test.jpg)
 
 
 If the timer runs out, then this uncancelable dialog box will pop up forcing the user to submit and proceed to the test report.
