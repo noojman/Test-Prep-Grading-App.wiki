@@ -1,3 +1,6 @@
+### User Progress Tracking and Prediction
+A key optional functionality of this app was to provide the user with personalized statistics and tracking information. This information was to be displayed in the Main Menu and also have an additional screen for detailed statistics.
+
 ### Verified Publisher Submission Page
 Currently, the database of tests (test answer keys) is an open community-developed collection. There is no verification process for the answer keys except for manually checking each one at the moment. A form of guaranteed answer key system would make the user experience far more consistent.
 
